@@ -1,0 +1,14 @@
+# Pip alternative to environment.yml.
+# NOTE: Prefer conda for lightgbm (see README). Installing lightgbm via pip
+# compiles from source and needs OpenMP/libomp; on macOS run `brew install libomp` first.
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.4.2
+xgboost==3.2.0
+lightgbm==4.6.0
+matplotlib==3.10.9
+seaborn==0.13.2
+openpyxl==3.1.5
+jupyter
+nbconvert
+ipykernel

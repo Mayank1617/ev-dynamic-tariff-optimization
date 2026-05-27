@@ -1,0 +1,17 @@
+metric,value
+overall_rmse,0.013262593308564769
+overall_mae,0.005598568541219289
+overall_bias,-0.00019728976276658895
+revenue_gain_no_elasticity_pct,1.6387337199654473
+revenue_gain_with_elasticity_pct,0.41673404782614926
+congestion_reduction_pp,0.913998282419335
+avg_pricing_efficiency_score,0.9392333011633016
+pct_discount_intervals,47.17118239385446
+pct_base_intervals,48.440965242584674
+pct_surge_intervals,0.913998282419335
+drift_days_detected,0.0
+total_monitoring_days,6.0
+avg_station_composite_score,50.202429149797574
+demand_prediction_r2,0.9941
+congestion_clf_auc,0.9995
+congestion_clf_f1,0.9236
